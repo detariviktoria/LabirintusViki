@@ -1,0 +1,228 @@
+﻿<Window x:Class="Labirintus_WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Labirintus_WPF"
+        mc:Ignorable="d"
+        Title="Labirintus Útvonal Kereső" Height="800" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1200*"/>
+            <ColumnDefinition Width="97*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- fejlec -->
+        <Border Grid.Row="0" Background="#2C3E50" Padding="10">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text=" LABIRINTUS ÚTVONAL KERESŐ" 
+                          FontSize="20" FontWeight="Bold" 
+                          Foreground="White" VerticalAlignment="Center" Margin="0,0,20,0"/>
+
+                <Button Name="btnUjLabirintus" Content="Új Labirintus" 
+                        Width="120" Height="35" Margin="5,0"
+                        Click="BtnUjLabirintus_Click"
+                        Background="LightBlue" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+
+                <Button Name="btnKijaratValasztas" Content="Kijárat Választás" 
+                        Width="140" Height="35" Margin="5,0"
+                        Click="BtnKijaratValasztas_Click"
+                        Background="Green" Foreground="Black"
+                        BorderThickness="0" Cursor="Hand" IsEnabled="False"/>
+
+                <Button Name="btnAkadaly" Content="Akadály Elhelyezés" 
+                        Width="140" Height="35" Margin="5,0"
+                        Click="BtnAkadaly_Click"
+                        Background="Orange" Foreground="Black"
+                        BorderThickness="0" Cursor="Hand" IsEnabled="False"/>
+
+                <Button Name="btnUtvonal" Content="Legrövidebb Út" 
+                        Width="130" Height="35" Margin="5,0"
+                        Click="BtnUtvonal_Click"
+                        Background="Purple" Foreground="Black"
+                        BorderThickness="0" Cursor="Hand" IsEnabled="False"/>
+
+                <Button Name="btnAlternativUtak" Content="Alternatív Utak (2-5)" 
+                        Width="160" Height="35" Margin="5,0"
+                        Click="BtnAlternativUtak_Click"
+                        Background="Brown" Foreground="Black"
+                        BorderThickness="0" Cursor="Hand" IsEnabled="False"/>
+            </StackPanel>
+        </Border>
+
+        <!-- labirintus megjelenítes -->
+        <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+            <Canvas Name="canvasLabirintus" 
+            Background="White" 
+            Margin="20"
+            MouseLeftButtonDown="CanvasLabirintus_MouseLeftButtonDown">
+                <!-- labirintus -->
+            </Canvas>
+        </ScrollViewer>
+
+        <!-- lablecben az informaciok -->
+        <Border Grid.Row="1" Background="DarkBlue" Padding="10" Margin="0,693,0,0" Grid.RowSpan="2">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Name="lblStatus" 
+                   Text="Készítés: Hozz létre egy új labirintust a kezdéshez!" 
+                   Foreground="White" FontSize="12" 
+                   VerticalAlignment="Center" Margin="0,0,20,0"/>
+
+                <TextBlock Name="lblKijaratInfo" 
+                   Text="" 
+                   Foreground="Gray" FontSize="11" 
+                   VerticalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Dialógus: Új labirintus mérete -->
+        <Grid Name="gridUjLabirintusDialog" Grid.RowSpan="3" 
+      Background="#80000000" Visibility="Collapsed"
+      MouseLeftButtonDown="GridUjLabirintusDialog_MouseLeftButtonDown">
+            <Border Background="White" Width="400" Height="250" 
+            HorizontalAlignment="Center" VerticalAlignment="Center"
+            CornerRadius="5" Padding="20"
+            MouseLeftButtonDown="Border_DialogClick">
+                <StackPanel>
+                    <TextBlock Text="Új Labirintus Létrehozása" 
+                      FontSize="18" FontWeight="Bold" 
+                      Margin="0,0,0,20"/>
+
+                    <TextBlock Text="Magasság:" Margin="0,10,0,5"/>
+                    <TextBox Name="txtMagassag" Text="10" FontSize="14" Padding="5"/>
+
+                    <TextBlock Text="Szélesség:" Margin="0,10,0,5"/>
+                    <TextBox Name="txtSzelesseg" Text="10" FontSize="14" Padding="5"/>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+                        <Button Content="Mégse" Width="80" Height="30" Margin="5,0"
+                        Click="BtnMegse_Click" 
+                        Background="#95A5A6" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+                        <Button Content="Létrehozás" Width="100" Height="30" Margin="5,0"
+                        Click="BtnLabirintusLetrehozas_Click"
+                        Background="#3498DB" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Dialógus: Kijárat választás -->
+        <Grid Name="gridKijaratDialog" Grid.RowSpan="3" 
+      Background="#80000000" Visibility="Collapsed"
+      MouseLeftButtonDown="GridKijaratDialog_MouseLeftButtonDown">
+            <Border Background="White" Width="350" Height="300" 
+            HorizontalAlignment="Center" VerticalAlignment="Center"
+            CornerRadius="5" Padding="20"
+            MouseLeftButtonDown="Border_DialogClick">
+                <StackPanel>
+                    <TextBlock Text="Kijárat Választása" 
+                      FontSize="18" FontWeight="Bold" 
+                      Margin="0,0,0,15"/>
+
+                    <ListBox Name="listBoxKijaratok" 
+                    Height="150" 
+                    SelectionChanged="ListBoxKijaratok_SelectionChanged"
+                    Margin="0,0,0,15"/>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Content="Mégse" Width="80" Height="30" Margin="5,0"
+                        Click="BtnKijaratMegse_Click"
+                        Background="#95A5A6" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+                        <Button Name="btnKijaratValasztasOk" Content="Kiválasztás" Width="100" Height="30" Margin="5,0"
+                        Click="BtnKijaratValasztasOk_Click"
+                        Background="#27AE60" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"
+                        IsEnabled="False"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+        <!-- Dialógus: Akadály elhelyezés -->
+        <Grid Name="gridAkadalyDialog" Grid.RowSpan="3" 
+      Background="#80000000" Visibility="Collapsed"
+      MouseLeftButtonDown="GridAkadalyDialog_MouseLeftButtonDown">
+            <Border Background="White" Width="350" Height="300" 
+            HorizontalAlignment="Center" VerticalAlignment="Center"
+            CornerRadius="5" Padding="20"
+            MouseLeftButtonDown="Border_DialogClick">
+                <StackPanel>
+                    <TextBlock Text="Akadály Elhelyezése" 
+                      FontSize="18" FontWeight="Bold" 
+                      Margin="0,0,0,15"/>
+
+                    <TextBlock Text="Akadály típusa:" Margin="0,0,0,5"/>
+                    <ComboBox Name="comboBoxAkadalyTipus" 
+                     SelectionChanged="ComboBoxAkadalyTipus_SelectionChanged"
+                     Margin="0,0,0,15">
+                        <ComboBoxItem Content="Összeomlott fal (költség: 3)" Tag="1"/>
+                        <ComboBoxItem Content="Mély gödör (költség: 5)" Tag="2"/>
+                        <ComboBoxItem Content="Csapdaajtó (költség: 4)" Tag="3"/>
+                    </ComboBox>
+
+                    <TextBlock Text="Költség:" Margin="0,0,0,5"/>
+                    <TextBox Name="txtAkadalyKoltseg" Text="3" FontSize="14" Padding="5"
+                    Margin="0,0,0,15"/>
+
+                    <TextBlock Text="Kattints a labirintusban az akadály elhelyezéséhez!" 
+                      TextWrapping="Wrap" 
+                      Foreground="#27AE60" FontWeight="Bold"
+                      Margin="0,0,0,15"/>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Content="Mégse" Width="80" Height="30" Margin="5,0"
+                        Click="BtnAkadalyMegse_Click"
+                        Background="#95A5A6" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+                        <Button Name="btnAkadalyKivalasztas" Content="Kiválasztás" Width="100" Height="30" Margin="5,0"
+                        Click="BtnAkadalyKivalasztas_Click"
+                        Background="#27AE60" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Dialógus: Alternatív utak száma -->
+        <Grid Name="gridAlternativUtakDialog" Grid.RowSpan="3" 
+      Background="#80000000" Visibility="Collapsed"
+      MouseLeftButtonDown="GridAlternativUtakDialog_MouseLeftButtonDown">
+            <Border Background="White" Width="300" Height="200" 
+            HorizontalAlignment="Center" VerticalAlignment="Center"
+            CornerRadius="5" Padding="20"
+            MouseLeftButtonDown="Border_DialogClick">
+                <StackPanel>
+                    <TextBlock Text="Alternatív Útvonalak Keresése" 
+                      FontSize="18" FontWeight="Bold" 
+                      Margin="0,0,0,15"/>
+
+                    <TextBlock Text="Hány alternatív útvonalat keresünk? (2-5):" 
+                      Margin="0,0,0,5"/>
+                    <TextBox Name="txtAlternativUtakSzama" Text="3" FontSize="14" Padding="5"
+                    Margin="0,0,0,20"/>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Content="Mégse" Width="80" Height="30" Margin="5,0"
+                        Click="BtnAlternativMegse_Click"
+                        Background="#95A5A6" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+                        <Button Content="Keresés" Width="100" Height="30" Margin="5,0"
+                        Click="BtnAlternativKereses_Click"
+                        Background="#E74C3C" Foreground="White"
+                        BorderThickness="0" Cursor="Hand"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

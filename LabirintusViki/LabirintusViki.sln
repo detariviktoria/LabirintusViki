@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabirintusViki", "LabirintusViki\LabirintusViki.csproj", "{1F524464-20AD-442B-B238-59FD6205DAEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Labirintus_WPF", "Labirintus_WPF\Labirintus_WPF.csproj", "{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F524464-20AD-442B-B238-59FD6205DAEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F524464-20AD-442B-B238-59FD6205DAEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F524464-20AD-442B-B238-59FD6205DAEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F524464-20AD-442B-B238-59FD6205DAEC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1307575B-B6DE-4129-B947-97744E30F29B}
+	EndGlobalSection
+EndGlobal

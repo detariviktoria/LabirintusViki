@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Suli\\13\\Asztali\\LabirintusViki\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}|Labirintus_WPF\\Labirintus_WPF.csproj|c:\\suli\\13\\asztali\\labirintusviki\\labirintus_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}|Labirintus_WPF\\Labirintus_WPF.csproj|solutionrelative:labirintus_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\godor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\godor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\akadaly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\akadaly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\csapdaajto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\csapdaajto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\labirintus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\labirintus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\mezo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\mezo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\omles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\omles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\utvonal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\utvonal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintusviki\\utvonalkereso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F524464-20AD-442B-B238-59FD6205DAEC}|LabirintusViki\\LabirintusViki.csproj|solutionrelative:labirintusviki\\utvonalkereso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}|Labirintus_WPF\\Labirintus_WPF.csproj|C:\\Suli\\13\\Asztali\\LabirintusViki\\labirintus_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B1A26ABD-4D3A-4FE3-9F05-D3B52BE2A90C}|Labirintus_WPF\\Labirintus_WPF.csproj|solutionrelative:labirintus_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Labirintus.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Labirintus.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Labirintus.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Labirintus.cs",
+              "RelativeToolTip": "LabirintusViki\\Labirintus.cs",
+              "ViewState": "AgIAADIBAAAAAAAAAAAAAEMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:37:27.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mezo.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Mezo.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Mezo.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Mezo.cs",
+              "RelativeToolTip": "LabirintusViki\\Mezo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:37:35.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Godor.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Godor.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Godor.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Godor.cs",
+              "RelativeToolTip": "LabirintusViki\\Godor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:37:18.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Csapdaajto.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Csapdaajto.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Csapdaajto.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Csapdaajto.cs",
+              "RelativeToolTip": "LabirintusViki\\Csapdaajto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:37:12.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Akadaly.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Akadaly.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Akadaly.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Akadaly.cs",
+              "RelativeToolTip": "LabirintusViki\\Akadaly.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:35:43.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\Labirintus_WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Labirintus_WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\Labirintus_WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Labirintus_WPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAmwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:59:28.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UtvonalKereso.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\UtvonalKereso.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\UtvonalKereso.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\UtvonalKereso.cs",
+              "RelativeToolTip": "LabirintusViki\\UtvonalKereso.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAAAAACsBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:38:01.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Utvonal.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Utvonal.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Utvonal.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Utvonal.cs",
+              "RelativeToolTip": "LabirintusViki\\Utvonal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:37:51.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Program.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Program.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Program.cs",
+              "RelativeToolTip": "LabirintusViki\\Program.cs",
+              "ViewState": "AgIAAGEBAAAAAAAAAAAQwHoBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:34:57.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Omles.cs",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Omles.cs",
+              "RelativeDocumentMoniker": "LabirintusViki\\Omles.cs",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\LabirintusViki\\Omles.cs",
+              "RelativeToolTip": "LabirintusViki\\Omles.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:37:41.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Suli\\13\\Asztali\\LabirintusViki\\Labirintus_WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Labirintus_WPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Suli\\13\\Asztali\\LabirintusViki\\Labirintus_WPF\\MainWindow.xaml",
+              "RelativeToolTip": "Labirintus_WPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-14T17:59:29.49Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

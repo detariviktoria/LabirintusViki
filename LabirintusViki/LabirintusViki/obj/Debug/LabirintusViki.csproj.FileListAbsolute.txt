@@ -1,0 +1,7 @@
+C:\Suli\13\Asztali\LabirintusViki\LabirintusViki\bin\Debug\LabirintusViki.exe.config
+C:\Suli\13\Asztali\LabirintusViki\LabirintusViki\bin\Debug\LabirintusViki.exe
+C:\Suli\13\Asztali\LabirintusViki\LabirintusViki\bin\Debug\LabirintusViki.pdb
+C:\Suli\13\Asztali\LabirintusViki\LabirintusViki\obj\Debug\LabirintusViki.csproj.AssemblyReference.cache
+C:\Suli\13\Asztali\LabirintusViki\LabirintusViki\obj\Debug\LabirintusViki.csproj.CoreCompileInputs.cache
+C:\Suli\13\Asztali\LabirintusViki\LabirintusViki\obj\Debug\LabirintusViki.exe
+C:\Suli\13\Asztali\LabirintusViki\LabirintusViki\obj\Debug\LabirintusViki.pdb
